@@ -1,0 +1,12 @@
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\dto\UserResponseDto.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\repository\UserRepository.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\security\JwtService.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\controller\AuthController.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\controller\ApiExceptionHandler.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\service\AuthService.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\config\SecurityConfig.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\dto\RegisterRequestDto.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\model\UserEntity.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\MsAuthApplication.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\dto\AuthRequestDto.java
+C:\Users\Pichau\Documents\ServiceDiscovery__ApiGateway\ms-auth\src\main\java\br\edu\ucsal\auth\dto\AuthResponseDto.java

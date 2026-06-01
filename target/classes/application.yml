@@ -1,0 +1,37 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ms-auth
+  datasource:
+    url: jdbc:h2:file:./data/ms-auth-db;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:dXNhX3VtYV9jaGF2ZV9zZWNyZXRhX211aXRvX2xvbmdhX2Jhc2U2NA==}
+    expiration-ms: 3600000
+
+logging:
+  level:
+    root: INFO
+    com.netflix.discovery: INFO

@@ -1,0 +1,12 @@
+br\edu\ucsal\auth\controller\AuthController.class
+br\edu\ucsal\auth\dto\AuthRequestDto.class
+br\edu\ucsal\auth\security\JwtService.class
+br\edu\ucsal\auth\controller\ApiExceptionHandler.class
+br\edu\ucsal\auth\dto\UserResponseDto.class
+br\edu\ucsal\auth\service\AuthService.class
+br\edu\ucsal\auth\model\UserEntity.class
+br\edu\ucsal\auth\dto\AuthResponseDto.class
+br\edu\ucsal\auth\dto\RegisterRequestDto.class
+br\edu\ucsal\auth\config\SecurityConfig.class
+br\edu\ucsal\auth\MsAuthApplication.class
+br\edu\ucsal\auth\repository\UserRepository.class
